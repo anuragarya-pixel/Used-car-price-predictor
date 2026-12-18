@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env*
+.streamlit/secrets.toml
+data/
+*.zip
+*.pyc
+kaggle.json
+train-data.csv
+test-data.csv

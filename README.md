@@ -1,5 +1,13 @@
 # Used Car Price Predictor
 
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://used-car-price-predictor-anurag.streamlit.app/)
+
+![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)
+
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?style=for-the-badge&logo=scikitlearn)
+
+![Plotly](https://img.shields.io/badge/Plotly-Interactive%20EDA-3F4F75?style=for-the-badge&logo=plotly)
+
 **Anurag Arya** · [GitHub](https://github.com/anuragarya-pixel) · [LinkedIn](https://www.linkedin.com/in/anurag-arya-iitd/)
 
 How much can a dealer pay for a used car while preserving a target margin? Used Car Price Predictor connects an exploratory analysis of 6,019 vehicles in 11 Indian cities to a pricing model, purchase budget and relocation scenario. All prices refer to the **2019 sample** in ₹ lakh (1 lakh = ₹100,000).
